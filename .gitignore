@@ -1,0 +1,34 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and temporary files
+build/
+dist/
+*.egg-info/
+*.log
+tmp/
+temp/
+
+# Large local artifacts
+models/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Profiling outputs
+*.ncu-rep
+*.nsys-rep
+*.sqlite
